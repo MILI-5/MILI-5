@@ -1,16 +1,79 @@
-## Hi there 👋
+# Hi, I'm Sanjana Waghmare 👋
 
-<!--
-**MILI-5/MILI-5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI/ML Engineer building production-grade AI systems  
+🎓 IIT Madras BS Data Science Student  
+💡 Interested in GenAI, RAG Systems, ML Engineering & Full-Stack AI
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Tech Stack
+
+### Languages
+- Python
+- JavaScript
+- TypeScript
+- SQL
+
+### AI/ML
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- Pandas
+- NumPy
+
+### GenAI & RAG
+- LangChain
+- FAISS
+- ChromaDB
+- OpenAI API
+- Hugging Face
+- Sentence Transformers
+
+### Backend & Deployment
+- FastAPI
+- Node.js
+- Express.js
+- Docker
+- GitHub Actions
+
+### Frontend
+- React
+- Next.js
+- TailwindCSS
+
+---
+
+## 🔥 Featured Projects
+
+### 📄 RAG Document Intelligence Chatbot
+AI-powered chatbot using LangChain, vector embeddings, semantic search, and LLMs for document Q&A.
+
+### 📈 Customer Churn Prediction System
+Machine learning system to predict customer churn using classification models and data visualization.
+
+### 📊 COVID-19 Time Series Forecasting
+Forecasting and trend analysis using Prophet, Pandas, and advanced data analytics.
+
+### 🚚 Real-Time Delivery Tracking System
+Multi-vendor real-time tracking platform using Socket.IO, Next.js, Node.js, and MongoDB.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced RAG Architectures
+- LLM Fine-Tuning
+- AI Agents
+- ML System Design
+- Scalable FastAPI Backends
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/sanjana-waghmare-9816333bb
+- GitHub: https://github.com/MILI-5
+
+---
+
+⭐ Building AI systems that solve real-world problems.
