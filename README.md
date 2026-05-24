@@ -77,3 +77,24 @@ Multi-vendor real-time tracking platform using Socket.IO, Next.js, Node.js, and 
 ---
 
 ⭐ Building AI systems that solve real-world problems.
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=MILI-5&show_icons=true&theme=tokyonight" height="180em" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MILI-5&layout=compact&theme=tokyonight" height="180em" />
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=MILI-5&theme=tokyonight" />
+
+</p>
