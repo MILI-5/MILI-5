@@ -1,6 +1,6 @@
 # Hi, I'm Sanjana Waghmare 👋
 
-🚀 AI/ML Engineer building production-grade AI systems  
+🚀 AI/ML Intern building  AI systems  
 🎓 IIT Madras BS Data Science Student  
 💡 Interested in GenAI, RAG Systems, ML Engineering & Full-Stack AI
 
